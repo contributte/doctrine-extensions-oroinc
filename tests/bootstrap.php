@@ -8,3 +8,6 @@ if (@!include __DIR__ . '/../vendor/autoload.php') {
 }
 
 Environment::setup(__DIR__);
+
+// oro/doctrine-extensions uses deprecated (double) cast in PercentType.php on PHP 8.6
+error_reporting(E_ALL & ~E_DEPRECATED);
